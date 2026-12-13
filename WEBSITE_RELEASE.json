@@ -1,0 +1,19 @@
+{
+  "website/app.mjs": "adea782fe592975dcd06cc27355fd65819ca5b3eba9444570a3bf956a9654e9d",
+  "website/audit.mjs": "e08aea6802aceca036e5c600887f5a0004e48e3d3fd8f468f022e70bc98097a9",
+  "website/index.html": "7a48267c337b5a7c914eb73147c148f4f9e540fc0f3427def0c2becaef07571a",
+  "website/study.json": "4ae3c520171c648584d1622b52ec5b03d15b3d057c6b311d4a7c2304590e08ae",
+  "website/style.css": "3ee9f5687edf822240a64c08d9ad32f94c22248245fd7c6aa97873c01b73b379",
+  "website/traces/c10-b40-candidate.json": "96fd318e96a9d3b5bfe0b61aa24152235fd57657e42a81e069008438f0586617",
+  "website/traces/c10-b40-minimax.json": "948de946ba33eba9e913de94ae06d3023c70a9a9ed5dbedeae304782a4578b1c",
+  "website/traces/c10-b40-rate.json": "fe8e56e165ea78938bac294de4da0d8b705ee925f71bf7342b997033490bec11",
+  "website/traces/c10-b5-candidate.json": "8b25b34d7a83bfdb86ce3faabbe28425cc6238594bfbdc0ea60edb3755f81521",
+  "website/traces/c10-b5-minimax.json": "b43be55ee6b98a82c83793cc98daa4024915779ca919d31871cda681fa6153de",
+  "website/traces/c10-b5-rate.json": "fe8e56e165ea78938bac294de4da0d8b705ee925f71bf7342b997033490bec11",
+  "website/traces/c40-b40-candidate.json": "0491796b1966118a54c6cd4ed3f5d4397914964f63c58e23dca793ecd4d89629",
+  "website/traces/c40-b40-minimax.json": "818d2c8a70adbf7ec073206da4fbe517ce10ee323e4d9092e466eb2802d75d7d",
+  "website/traces/c40-b40-rate.json": "ef860cec22e6407e7a175d9a229ef394dce5b0fdfcbf082dd3214d5d3e165ceb",
+  "website/traces/c40-b5-candidate.json": "958e82cb1df6eebd07c27445d5e42ff00451ad915cfa015c983516023b0b6ad8",
+  "website/traces/c40-b5-minimax.json": "9348eb9862600ef3f97dfbf569b6908323ec19c4a7258e3de497db105c6d69ad",
+  "website/traces/c40-b5-rate.json": "ef860cec22e6407e7a175d9a229ef394dce5b0fdfcbf082dd3214d5d3e165ceb"
+}
