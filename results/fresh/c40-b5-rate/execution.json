@@ -1,0 +1,23 @@
+{
+  "cell": {
+    "id": "c40-b5-rate",
+    "capacity": 40,
+    "buffer": 5,
+    "policy": "rate"
+  },
+  "status": "failed",
+  "exit_code": 101,
+  "elapsed_seconds": 0.013363500000195927,
+  "command": [
+    "/Users/harshkashyap/Projects/Research/Professor-Outreach/sessions/new-faculty-research-2026-12-12/projects/venkat-arun/author-code-traced/minimax/target/release/abr",
+    "--csv",
+    "--out",
+    "/Users/harshkashyap/Projects/Research/Professor-Outreach/sessions/new-faculty-research-2026-12-12/projects/venkat-arun/results/fresh/c40-b5-rate/native",
+    "--sim-c",
+    "40",
+    "--sim-b",
+    "5",
+    "--sim-max-rate"
+  ],
+  "trace_steps": 3
+}

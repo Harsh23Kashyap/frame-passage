@@ -1,0 +1,6 @@
+{
+  "trace_patch": "qa/trace-only.patch",
+  "unchanged_workspace_files": 40,
+  "binary_sha256": "74b6759e701502d5890c4998ed6ee5a2c769a407076abf4af87651840924f4a3",
+  "scope": "One serialization statement added after the committed step; no control, model, horizon or policy changes."
+}

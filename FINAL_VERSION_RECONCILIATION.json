@@ -1,0 +1,465 @@
+{
+  "final_url": "https://www.usenix.org/system/files/nsdi26-pan.pdf",
+  "sha256": "65a5087cfa06377f7c3c9ce9eed5eac97e15671ddab20197f028f65afa47c8f0",
+  "author_logical_lines": 1140,
+  "final_logical_lines": 1230,
+  "exact_read_mappings": [
+    {
+      "final": [
+        19,
+        68
+      ],
+      "already_read_author": [
+        1,
+        50
+      ]
+    },
+    {
+      "final": [
+        73,
+        128
+      ],
+      "already_read_author": [
+        51,
+        106
+      ]
+    },
+    {
+      "final": [
+        133,
+        187
+      ],
+      "already_read_author": [
+        107,
+        161
+      ]
+    },
+    {
+      "final": [
+        192,
+        259
+      ],
+      "already_read_author": [
+        162,
+        229
+      ]
+    },
+    {
+      "final": [
+        264,
+        356
+      ],
+      "already_read_author": [
+        230,
+        322
+      ]
+    },
+    {
+      "final": [
+        361,
+        421
+      ],
+      "already_read_author": [
+        323,
+        383
+      ]
+    },
+    {
+      "final": [
+        426,
+        488
+      ],
+      "already_read_author": [
+        384,
+        446
+      ]
+    },
+    {
+      "final": [
+        493,
+        547
+      ],
+      "already_read_author": [
+        447,
+        501
+      ]
+    },
+    {
+      "final": [
+        552,
+        610
+      ],
+      "already_read_author": [
+        502,
+        560
+      ]
+    },
+    {
+      "final": [
+        616,
+        676
+      ],
+      "already_read_author": [
+        561,
+        621
+      ]
+    },
+    {
+      "final": [
+        691,
+        695
+      ],
+      "already_read_author": [
+        631,
+        635
+      ]
+    },
+    {
+      "final": [
+        697,
+        699
+      ],
+      "already_read_author": [
+        637,
+        639
+      ]
+    },
+    {
+      "final": [
+        706,
+        708
+      ],
+      "already_read_author": [
+        646,
+        648
+      ]
+    },
+    {
+      "final": [
+        710,
+        710
+      ],
+      "already_read_author": [
+        650,
+        650
+      ]
+    },
+    {
+      "final": [
+        713,
+        714
+      ],
+      "already_read_author": [
+        653,
+        654
+      ]
+    },
+    {
+      "final": [
+        717,
+        718
+      ],
+      "already_read_author": [
+        657,
+        658
+      ]
+    },
+    {
+      "final": [
+        720,
+        724
+      ],
+      "already_read_author": [
+        660,
+        664
+      ]
+    },
+    {
+      "final": [
+        738,
+        738
+      ],
+      "already_read_author": [
+        678,
+        678
+      ]
+    },
+    {
+      "final": [
+        752,
+        753
+      ],
+      "already_read_author": [
+        692,
+        693
+      ]
+    },
+    {
+      "final": [
+        755,
+        755
+      ],
+      "already_read_author": [
+        695,
+        695
+      ]
+    },
+    {
+      "final": [
+        757,
+        757
+      ],
+      "already_read_author": [
+        697,
+        697
+      ]
+    },
+    {
+      "final": [
+        772,
+        867
+      ],
+      "already_read_author": [
+        708,
+        803
+      ]
+    },
+    {
+      "final": [
+        872,
+        930
+      ],
+      "already_read_author": [
+        804,
+        862
+      ]
+    },
+    {
+      "final": [
+        1011,
+        1088
+      ],
+      "already_read_author": [
+        935,
+        1012
+      ]
+    },
+    {
+      "final": [
+        1093,
+        1158
+      ],
+      "already_read_author": [
+        1013,
+        1078
+      ]
+    },
+    {
+      "final": [
+        1164,
+        1225
+      ],
+      "already_read_author": [
+        1079,
+        1140
+      ]
+    }
+  ],
+  "full_final_read_complete": true,
+  "changed_ranges_read": [
+    {
+      "kind": "insert",
+      "final": [
+        1,
+        18
+      ]
+    },
+    {
+      "kind": "insert",
+      "final": [
+        69,
+        72
+      ]
+    },
+    {
+      "kind": "insert",
+      "final": [
+        129,
+        132
+      ]
+    },
+    {
+      "kind": "insert",
+      "final": [
+        188,
+        191
+      ]
+    },
+    {
+      "kind": "insert",
+      "final": [
+        260,
+        263
+      ]
+    },
+    {
+      "kind": "insert",
+      "final": [
+        357,
+        360
+      ]
+    },
+    {
+      "kind": "insert",
+      "final": [
+        422,
+        425
+      ]
+    },
+    {
+      "kind": "insert",
+      "final": [
+        489,
+        492
+      ]
+    },
+    {
+      "kind": "insert",
+      "final": [
+        548,
+        551
+      ]
+    },
+    {
+      "kind": "insert",
+      "final": [
+        611,
+        615
+      ]
+    },
+    {
+      "kind": "replace",
+      "final": [
+        677,
+        690
+      ]
+    },
+    {
+      "kind": "replace",
+      "final": [
+        696,
+        696
+      ]
+    },
+    {
+      "kind": "replace",
+      "final": [
+        700,
+        705
+      ]
+    },
+    {
+      "kind": "replace",
+      "final": [
+        709,
+        709
+      ]
+    },
+    {
+      "kind": "replace",
+      "final": [
+        711,
+        712
+      ]
+    },
+    {
+      "kind": "replace",
+      "final": [
+        715,
+        716
+      ]
+    },
+    {
+      "kind": "replace",
+      "final": [
+        719,
+        719
+      ]
+    },
+    {
+      "kind": "replace",
+      "final": [
+        725,
+        737
+      ]
+    },
+    {
+      "kind": "replace",
+      "final": [
+        739,
+        751
+      ]
+    },
+    {
+      "kind": "replace",
+      "final": [
+        754,
+        754
+      ]
+    },
+    {
+      "kind": "replace",
+      "final": [
+        756,
+        756
+      ]
+    },
+    {
+      "kind": "replace",
+      "final": [
+        758,
+        771
+      ]
+    },
+    {
+      "kind": "insert",
+      "final": [
+        868,
+        871
+      ]
+    },
+    {
+      "kind": "replace",
+      "final": [
+        931,
+        1010
+      ]
+    },
+    {
+      "kind": "insert",
+      "final": [
+        1089,
+        1092
+      ]
+    },
+    {
+      "kind": "insert",
+      "final": [
+        1159,
+        1163
+      ]
+    },
+    {
+      "kind": "insert",
+      "final": [
+        1226,
+        1230
+      ]
+    }
+  ],
+  "changed_packet_read": "All276physicalpacketlinesread",
+  "visual_pages": [
+    18
+  ],
+  "limits": "Cover, proceedings pagination and reflow reconciled; originalbody remains17pages, final18includescover. Last-page Algorithms2\u20134/prose visually inspected; plotpixelsnotdigitized."
+}

@@ -1,0 +1,19 @@
+{
+  "files": {
+    "PROTOCOL.md": "bddf6adcca0f92fb4496eba4deeea379255b99643176e03076058c211c6c7af7",
+    "cohort.json": "40e88ad93aa1eef3b697674be1c0876e944a69a9bfa9623cec0696b0b92a0d1d",
+    "collect.py": "8c7500847183c7d64433c2508ea2524b7e45e0b39fdf329e56b4993c8f256934",
+    "check_results.py": "b3019b3794475d0b8bce87d41972e6e182d047dc8feb511e0d953fa7aba9d3c5",
+    "test_checker.py": "d08a7da21eca4fa5cd06de4d0445bccd26bd6db06742bb9aa2b9fc9494c4a129",
+    "prepare_native.py": "dab6b8b92c5c178c3e52c291f6a87b3a9e0a1f71093d6689e2cf11f8fb25277d",
+    "run_study.py": "837edcd104ff59a7a9b5237c371a00c6aef243d15b7b7e7ce7e9805fdd0849e5",
+    "qa/native-Cargo.lock": "4e11586d4f9c31c8a20cc3669383d216b5594f10391f7a6d1223b7f524931614",
+    "qa/trace-only.patch": "eedd8119430a2ec1dc8b7b8aa85d312f170ed3b20d01bba71301f3fd7b5954e6",
+    "qa/trace-source-manifest.json": "bd75c24c647191edea0c44b0b4e591289dafe2812c218ad0913cb7e952f7ae4b",
+    "qa/traced-build-proof.json": "95abdfcffae05ad7d09cffc6cd35c587b454a870eaa88df8fcc9f7eaec76954e"
+  },
+  "binary_sha256": "74b6759e701502d5890c4998ed6ee5a2c769a407076abf4af87651840924f4a3",
+  "upstream_head": "1291d3e8ee565d9f442abe49f5e75b54bbeefa68",
+  "collection_started": false,
+  "note": "Prospectively frozen before first cohort process; separate default feasibility excluded."
+}

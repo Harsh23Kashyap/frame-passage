@@ -1,0 +1,22 @@
+--- before
++++ after
+@@ -2178,12 +2178,19 @@
+         //     start.elapsed()
+         // );
+         // ccs.reset_moves();
++        eprintln!("PROBE_INPUT:{}", serde_json::json!({
++            "step": t, "action": best_cc_move,
++            "before": ccs.history.back().unwrap()
++        }));
+         ccs.make_move(best_cc_move.as_ref().unwrap());
+         let network_move = if args.sim {
+             ccs.get_network_move_sim(&args)
+         } else {
+             ccs.any_move_guess()
+         };
++        eprintln!("PROBE_NETWORK:{}", serde_json::json!({
++            "step": t, "network_action": network_move
++        }));
+         ccs.make_move(network_move.as_ref().unwrap());
+         ccs.commit_and_prepare();
+         let bb = ccs.belief_bounds;

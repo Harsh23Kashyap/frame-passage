@@ -1,0 +1,22 @@
+{
+  "id": "c40-b40-original",
+  "cell": {
+    "capacity": 40,
+    "buffer": 40,
+    "policy": "original"
+  },
+  "status": "failed",
+  "exit_code": 101,
+  "elapsed_seconds": 0.012537458000224433,
+  "command": [
+    "/Users/harshkashyap/Projects/Research/Professor-Outreach/sessions/new-faculty-research-2026-12-12/projects/venkat-arun/author-code-diagnostic/minimax/target/release/probe_original",
+    "--csv",
+    "--out",
+    "/Users/harshkashyap/Projects/Research/Professor-Outreach/sessions/new-faculty-research-2026-12-12/projects/venkat-arun/probe-results/fresh/c40-b40-original/native",
+    "--sim-c",
+    "40",
+    "--sim-b",
+    "40",
+    "--sim-max-rate"
+  ]
+}

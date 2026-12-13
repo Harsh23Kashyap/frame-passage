@@ -1,0 +1,38 @@
+{
+  "paper": "Syntra: Synthesizing Cross-Layer Controllers for Low-Latency Video Streaming",
+  "url": "https://www.cs.utexas.edu/~venkatar/assets/papers/syntra.pdf",
+  "pages": 17,
+  "physical_layout_lines": 1123,
+  "read_intervals": [
+    [
+      1,
+      220
+    ],
+    [
+      221,
+      400
+    ],
+    [
+      401,
+      580
+    ],
+    [
+      581,
+      760
+    ],
+    [
+      761,
+      950
+    ],
+    [
+      951,
+      1123
+    ]
+  ],
+  "unread_intervals": [],
+  "full_read_complete": true,
+  "visual_pages": [],
+  "coverage": "All 17 author-PDF pages / 1123 physical layout lines read. Final proceedings text reconciled in FINAL_VERSION_RECONCILIATION.json; final page 18 algorithms visually inspected. Figure pixels have not been digitized.",
+  "experiment": "None selected or run",
+  "code_acquired": true
+}

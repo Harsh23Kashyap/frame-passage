@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/Users/harshkashyap/Projects/Research/Professor-Outreach/sessions/new-faculty-research-2026-12-12/projects/venkat-arun/check_results.py", line 103, in <module>
+    main()
+    ~~~~^^
+  File "/Users/harshkashyap/Projects/Research/Professor-Outreach/sessions/new-faculty-research-2026-12-12/projects/venkat-arun/check_results.py", line 84, in main
+    checked = [validate(ROOT / 'results' / args.collection / cell['id']) for cell in cohort]
+               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/harshkashyap/Projects/Research/Professor-Outreach/sessions/new-faculty-research-2026-12-12/projects/venkat-arun/check_results.py", line 68, in validate
+    near(float(row[key]), step['belief'][key], .00501)
+                          ~~~~~~~~~~~~~~^^^^^
+KeyError: 'min_q'

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "c10-b5-minimax",
+    "capacity": 10,
+    "buffer": 5,
+    "policy": "minimax"
+  },
+  {
+    "id": "c10-b5-rate",
+    "capacity": 10,
+    "buffer": 5,
+    "policy": "rate"
+  },
+  {
+    "id": "c10-b40-minimax",
+    "capacity": 10,
+    "buffer": 40,
+    "policy": "minimax"
+  },
+  {
+    "id": "c10-b40-rate",
+    "capacity": 10,
+    "buffer": 40,
+    "policy": "rate"
+  },
+  {
+    "id": "c40-b5-minimax",
+    "capacity": 40,
+    "buffer": 5,
+    "policy": "minimax"
+  },
+  {
+    "id": "c40-b5-rate",
+    "capacity": 40,
+    "buffer": 5,
+    "policy": "rate"
+  },
+  {
+    "id": "c40-b40-minimax",
+    "capacity": 40,
+    "buffer": 40,
+    "policy": "minimax"
+  },
+  {
+    "id": "c40-b40-rate",
+    "capacity": 40,
+    "buffer": 40,
+    "policy": "rate"
+  }
+]

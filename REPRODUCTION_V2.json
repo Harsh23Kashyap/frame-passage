@@ -1,0 +1,51 @@
+{
+  "cells": {
+    "c10-b5-minimax": {
+      "execution_equal": true,
+      "trace_equal": true,
+      "nontiming_csv_equal": true
+    },
+    "c10-b5-rate": {
+      "execution_equal": true,
+      "trace_equal": true,
+      "nontiming_csv_equal": true
+    },
+    "c10-b40-minimax": {
+      "execution_equal": true,
+      "trace_equal": true,
+      "nontiming_csv_equal": true
+    },
+    "c10-b40-rate": {
+      "execution_equal": true,
+      "trace_equal": true,
+      "nontiming_csv_equal": true
+    },
+    "c40-b5-minimax": {
+      "execution_equal": true,
+      "trace_equal": true,
+      "nontiming_csv_equal": true
+    },
+    "c40-b5-rate": {
+      "execution_equal": true,
+      "trace_equal": true,
+      "nontiming_csv_equal": true
+    },
+    "c40-b40-minimax": {
+      "execution_equal": true,
+      "trace_equal": true,
+      "nontiming_csv_equal": true
+    },
+    "c40-b40-rate": {
+      "execution_equal": true,
+      "trace_equal": true,
+      "nontiming_csv_equal": true
+    }
+  },
+  "frozen_files_unchanged": true,
+  "first_collection_unchanged": true,
+  "execution_replay_complete": true,
+  "all_cells_complete_both_runs": false,
+  "complete_reproduction": false,
+  "primary": null,
+  "qualification": "Matching native failures are execution replay, not completion of the registered comparison. Queue CSV bounds are not independently cross-validated against JSON."
+}

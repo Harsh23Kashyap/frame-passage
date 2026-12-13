@@ -1,0 +1,20 @@
+--- before
++++ after
+@@ -2045,13 +2045,14 @@
+             self.loss_fraction = self.loss_fraction / 2;
+         }
+         if self.sim_state == 0 {
++            let probe_rate = std::cmp::max(bb.min_c - bb.max_q, 1.into());
+             self.sim_state = self.args.probe_duration;
+             Some(ABRMove::ABR(
+-                ABRAction {cca_action: CCAAction { rate: std::cmp::max(bb.min_c - bb.max_q, 1.into())}, 
++                ABRAction {cca_action: CCAAction { rate: probe_rate}, 
+                 // need to change later
+                 new_frames_encoding: vec![],
+-                frames_sent: vec![FragmentedFrame {index, message_length: bb.min_c, length: 1.into(), encoded_frames: vec![index]}], 
+-                frames_in_backlog: vec![FragmentedFrame {index, message_length: bb.min_c, length: bb.min_c - 1, encoded_frames: vec![index]}]}))
++                frames_sent: vec![FragmentedFrame {index, message_length: bb.min_c, length: probe_rate, encoded_frames: vec![index]}], 
++                frames_in_backlog: vec![FragmentedFrame {index, message_length: bb.min_c, length: bb.min_c - probe_rate, encoded_frames: vec![index]}]}))
+             // Some(CCMove::CCA(CCAAction { rate: ALPHA.into() }))
+         } else {
+             //unimplemented!("Need to re-implement max allowed rate computation");

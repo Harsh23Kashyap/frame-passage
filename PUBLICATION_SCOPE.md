@@ -1,0 +1,1 @@
+This snapshot includes authored analysis, thin instrumentation patches and native execution records. Full upstream source, binaries, papers, private identity/contact records and local browser QA are excluded. Native records retain original execution paths to preserve sealed bytes. See README for source attribution, stopped runs and incomplete comparisons.

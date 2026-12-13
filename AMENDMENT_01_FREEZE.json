@@ -1,0 +1,8 @@
+{
+  "AMENDMENT_01.md": "972c3cd20f39833b7c964f9927adf9252392c0c8726cf15f3adf4deb141b814f",
+  "check_results_v2.py": "865a5193584dcf5c5cd8e3cc70131e8f76de06c4ecfb8d3d43c5ca85bcd25189",
+  "test_checker_v2.py": "8ac76551b4e61480c2e2c7acbd96c24b36d42e320421deac3bcf823778963615",
+  "continue_fresh.py": "70ebbaa3410ed88fe210383abf350116ec71c839bbcd388b414626349b236ad3",
+  "qa/first-collection-seal.json": "92355cc685186d77b48c9668615ff44f051e87d68909219d684e765d7ea3e590",
+  "qa/original-checker-failure.log": "f41d2ffa0365a56de13f7615514df29adba273da39dc4e66f3e93af7da0e7758"
+}

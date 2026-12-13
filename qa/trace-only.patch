@@ -1,0 +1,13 @@
+--- upstream/adaptive_bitrate.rs
++++ private/adaptive_bitrate.rs
+@@ -2188,6 +2188,10 @@
+         ccs.commit_and_prepare();
+         let bb = ccs.belief_bounds;
+         let last_obs = ccs.history.back().unwrap();
++        eprintln!("REVIEW_TRACE:{}", serde_json::json!({
++            "step": t, "action": best_cc_move, "network_action": network_move,
++            "observation": last_obs, "belief": bb
++        }));
+         /* 
+         info!(
+             "Step {} ({:.2?}): {}. {}. {}. nodes={}.",

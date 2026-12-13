@@ -1,0 +1,11 @@
+{
+  "binaries": {
+    "probe_original": "88b859027b94c40747de54f33e2fef0bc6b69bbedabc285045f375bec6a681b9",
+    "probe_candidate": "4b963611f8c9c3b897b4fb0ceffdde64fe38cc8cab6f0a79ca98b39fee529f2d"
+  },
+  "original_traced_binary_unchanged": true,
+  "source_patch_hashes": {
+    "diagnostic-logging.patch": "225dd0a90d374c540d035e27f466d0bd31cf88a596be873f8baa3da62b81b5c7",
+    "candidate-probe.patch": "967c015618d6067dd8e742f727b9a0aab8e1d0994ed67ed4b758f6158247d4ec"
+  }
+}

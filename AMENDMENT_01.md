@@ -1,0 +1,11 @@
+# Schema correction and continuation of the planned fresh collection
+
+The first collection is terminal: all four native minimax cells completed 100 steps; all four native rate-heuristic cells failed after three recorded steps at the author's unresolved-traffic assertion. These are implementation outcomes, not a comparative payload result. No cell is replaced or repaired under this amendment.
+
+The first independent checker then stopped with `KeyError: min_q`. My checker incorrectly assumed that every native CSV belief column also appears in serialized `BeliefBounds`. The author source explicitly marks `min_q` and `max_q` as `serde(skip_serializing)`. The trace-only statement correctly used the existing serializer. This is a checker schema error, not a native controller error. The original checker, protocol, binary, cohort and all first outputs remain sealed unchanged. The original failure transcript is saved in `qa/original-checker-failure.log`.
+
+`check_results_v2.py` changes only the projection check for those two unavailable JSON keys, retaining cross-checks for the six actually serialized belief fields. The two queue-bound CSV columns are checked for finite ordered values, but are **not independently cross-validated against JSON**. All other accounting checks remain unchanged. The planned fresh collection repeats the same binary, eight cells, settings, process limits and ordering. In addition to native trace equality, all CSV columns except runtime are compared across collections, including those queue columns. Reproduction is not independent verification of their correctness.
+
+The four failed cells prevent the registered complete-cohort primary result. It remains undefined; no average over successful minimax cells or short heuristic prefixes substitutes for it. A faithful replay of failures can be recorded as execution reproduction, separately from complete experimental reproduction. The existing website result gate remains closed. Diagnosing or repairing the heuristic would require a separate documented amendment/study, with these failures retained.
+
+This amendment and corrected checker are committed before the fresh collection. No model/API use or outreach is involved.

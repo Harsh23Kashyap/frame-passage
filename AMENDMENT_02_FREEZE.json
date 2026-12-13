@@ -1,0 +1,18 @@
+{
+  "files": {
+    "AMENDMENT_02.md": "e88775a0cd328169ff5da35700fc7a02b9901285992a99ec3845507a210e23fc",
+    "prepare_probe_diagnostic.py": "63b1ed0e1c97bb20a9f04786a838eed37bb591a732ec411823375cbb338ca366",
+    "collect_probe.py": "0481c478873838a2724fb0deb9a813628965b0ad72689ad7644ba26e12a8699a",
+    "check_probe.py": "f521d179f8755a5891a515f6b034d48eb619874b9bbcb124accc6d0c62d2d142",
+    "test_probe.py": "1f7755e810259175b0abc512df4d4345b2f84319faaeeda9a6cc5395b6c7a85d",
+    "check_results_v2.py": "865a5193584dcf5c5cd8e3cc70131e8f76de06c4ecfb8d3d43c5ca85bcd25189",
+    "qa/probe-diagnostic-build-proof.json": "387b6adbab565b3e9fb580cbc47f530f5a8b02db3eab145f5622e99bff8c770f",
+    "qa/diagnostic-logging.patch": "225dd0a90d374c540d035e27f466d0bd31cf88a596be873f8baa3da62b81b5c7",
+    "qa/candidate-probe.patch": "967c015618d6067dd8e742f727b9a0aab8e1d0994ed67ed4b758f6158247d4ec"
+  },
+  "binaries": {
+    "probe_original": "88b859027b94c40747de54f33e2fef0bc6b69bbedabc285045f375bec6a681b9",
+    "probe_candidate": "4b963611f8c9c3b897b4fb0ceffdde64fe38cc8cab6f0a79ca98b39fee529f2d"
+  },
+  "purpose": "Prospectively pinned before any diagnostic/candidate cohort execution. Original study/failures untouched."
+}

@@ -1,0 +1,22 @@
+{
+  "cell": {
+    "id": "c40-b40-minimax",
+    "capacity": 40,
+    "buffer": 40,
+    "policy": "minimax"
+  },
+  "status": "complete",
+  "exit_code": 0,
+  "elapsed_seconds": 240.34760149999966,
+  "command": [
+    "/Users/harshkashyap/Projects/Research/Professor-Outreach/sessions/new-faculty-research-2026-12-12/projects/venkat-arun/author-code-traced/minimax/target/release/abr",
+    "--csv",
+    "--out",
+    "/Users/harshkashyap/Projects/Research/Professor-Outreach/sessions/new-faculty-research-2026-12-12/projects/venkat-arun/results/fresh/c40-b40-minimax/native",
+    "--sim-c",
+    "40",
+    "--sim-b",
+    "40"
+  ],
+  "trace_steps": 100
+}
